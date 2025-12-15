@@ -153,7 +153,7 @@ body {
   position: relative;
   overflow: hidden;
   background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
-  padding: 6rem 0 4rem;
+  padding: 8rem 0 4rem;
 }
 
 /* Added subtle particles animation for hero section */
@@ -354,7 +354,7 @@ body {
 }
 
 .hero-title {
-  font-size: clamp(3rem, 8vw, 5rem);
+  font-size: clamp(2rem, 8vw, 5rem);
   font-weight: 900;
   margin-bottom: 1.5rem;
   line-height: 1.1;
@@ -381,18 +381,19 @@ body {
 }
 
 .hero-subtitle {
-  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  font-size: clamp(1rem, 3vw, 1.75rem);
   color: var(--color-light);
   margin-bottom: 1rem;
   font-weight: 600;
 }
 
 .hero-description {
-  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-size: clamp(0.9rem, 2vw, 1.25rem);
   color: rgba(255, 255, 255, 0.8);
   max-width: 700px;
   margin: 0 auto 2rem;
   line-height: 1.8;
+  padding: 0 1rem;
 }
 
 .hero-buttons {
@@ -400,6 +401,7 @@ body {
   gap: 1rem;
   justify-content: center;
   flex-wrap: wrap;
+  padding: 0 1rem;
 }
 
 .btn {
@@ -808,17 +810,21 @@ body {
   }
 
   .hero {
-    min-height: auto;
     padding: 8rem 0 4rem;
   }
 
   .hero-buttons {
     flex-direction: column;
     align-items: stretch;
+    gap: 1rem;
+    max-width: 400px;
+    margin: 0 auto;
   }
 
   .btn {
     justify-content: center;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
   }
 
   .services-grid-new,
@@ -849,6 +855,30 @@ body {
 
   .section {
     padding: 3rem 0;
+  }
+
+  .hero {
+    padding: 7rem 0 3rem;
+  }
+
+  .hero-content {
+    padding: 0 0.5rem;
+  }
+
+  .hero-title {
+    font-size: clamp(1.75rem, 10vw, 2.5rem);
+    margin-bottom: 1rem;
+  }
+
+  .hero-subtitle {
+    font-size: clamp(0.9rem, 4vw, 1.25rem);
+    margin-bottom: 0.75rem;
+  }
+
+  .hero-description {
+    font-size: clamp(0.85rem, 3vw, 1rem);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
   }
 
   .service-card,
