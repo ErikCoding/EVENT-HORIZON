@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVENT HORIZON - Solidna dawka radości na każdą okazję!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-text">EVENT</span>
+                    <span class="logo-highlight">HORIZON</span>
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <a href="#home" class="nav-link active">Start</a>
+                    <a href="#uslugi" class="nav-link">Usługi</a>
+                    <a href="#okazje" class="nav-link">Okazje</a>
+                    <a href="#galeria" class="nav-link">Galeria</a>
+                    <a href="#kontakt" class="nav-link">Kontakt</a>
+                </div>
+                
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Added particles container for subtle animated background effect -->
+        <div class="particles-container">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <!-- Added subtle entrance animation classes -->
+                    <h1 class="hero-title animate-fadeInUp">
+                        <span class="title-line">EVENT HORIZON</span>
+                    </h1>
+                    <p class="hero-subtitle animate-fadeInUp" style="animation-delay: 0.2s;">Solidna dawka radości na każdą okazję!</p>
+                    <p class="hero-description animate-fadeInUp" style="animation-delay: 0.4s;">
+                        Zajmujemy się wynajmem dmuchańców, fotobudek, namiotów, żywych maskotek i ścianek okolicznościowych, które uświetnią każdą imprezę.
+                    </p>
+                    <div class="hero-buttons animate-fadeInUp" style="animation-delay: 0.6s;">
+                        <a href="#kontakt" class="btn btn-primary">Skontaktuj się</a>
+                        <a href="tel:604735459" class="btn btn-secondary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            604 735 459
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Added scroll indicator for better UX -->
+        <div class="scroll-indicator">
+            <span>Przewiń</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="uslugi" class="section services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nasze Usługi</h2>
+                <p class="section-description">Oferujemy szeroki wybór atrakcji, które sprawią, że Twoja impreza będzie niezapomniana</p>
+            </div>
+            
+            <!-- Changed to masonry-style layout with featured card -->
+            <div class="services-grid-new">
+                <div class="service-card service-card-featured" data-tilt>
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Dmuchańce</h3>
+                    <p class="service-description">Kolorowe dmuchańce dla dzieci w każdym wieku. Bezpieczne i pełne radości! Mamy szeroki wybór różnych rozmiarów i motywów.</p>
+                </div>
+                
+                <div class="service-card" data-tilt>
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                            <polyline points="21 15 16 10 5 21"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Fotobudki</h3>
+                    <p class="service-description">Profesjonalne fotobudki z gadżetami - uwiecznij najlepsze chwile!</p>
+                </div>
+                
+                <div class="service-card" data-tilt>
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Namioty</h3>
+                    <p class="service-description">Przestronne namioty eventowe chroniące przed słońcem i deszczem.</p>
+                </div>
+                
+                <div class="service-card" data-tilt>
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="8" r="7"></circle>
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Żywe Maskotki</h3>
+                    <p class="service-description">Urocze maskotki, które zachwycą dzieci i dodadzą magii wydarzeniu.</p>
+                </div>
+                
+                <div class="service-card service-card-wide" data-tilt>
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect>
+                            <polyline points="17 2 12 7 7 2"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Ścianki Okolicznościowe</h3>
+                    <p class="service-description">Eleganckie ścianki idealne do zdjęć i jako dekoracja wydarzenia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Occasions Section -->
+    <section id="okazje" class="section occasions">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Idealne Na</h2>
+                <p class="section-description">Nasze usługi sprawdzą się na każdej okazji</p>
+            </div>
+            
+            <div class="occasions-grid">
+                <div class="occasion-card">
+                    <div class="occasion-icon">🎪</div>
+                    <h3 class="occasion-title">Festyny</h3>
+                    <p class="occasion-description">Kompleksowa obsługa festynów rodzinnych i miejskich</p>
+                </div>
+                
+                <div class="occasion-card">
+                    <div class="occasion-icon">⛪</div>
+                    <h3 class="occasion-title">Komunie</h3>
+                    <p class="occasion-description">Uświetnij pierwszy dzień komunii swojego dziecka</p>
+                </div>
+                
+                <div class="occasion-card">
+                    <div class="occasion-icon">🎂</div>
+                    <h3 class="occasion-title">Urodziny</h3>
+                    <p class="occasion-description">Niezapomniane przyjęcia urodzinowe dla dzieci i dorosłych</p>
+                </div>
+                
+                <div class="occasion-card">
+                    <div class="occasion-icon">🌳</div>
+                    <h3 class="occasion-title">Pikniki</h3>
+                    <p class="occasion-description">Atrakcje plenerowe na każdy piknik firmowy czy rodzinny</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="section gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galeria</h2>
+                <p class="section-description">Zobacz jak wyglądają nasze atrakcje w akcji</p>
+            </div>
+            
+            <!-- Added real Unsplash images for events and parties -->
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://scontent-waw2-2.xx.fbcdn.net/v/t39.30808-6/506533916_122222447762041355_1260441130217633639_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-RJ5wcqcJ14Q7kNvwF-J9Es&_nc_oc=AdnKytfFHBCAy1flak_LgJ4kn_ld5XL4gABWYGGvKAYLMOu-qcE2EuuPydXFKWHRa48&_nc_zt=23&_nc_ht=scontent-waw2-2.xx&_nc_gid=WmRVS49S_-ozQs5pJI1eiQ&oh=00_AfmnT1e1Iojr_cbB-SW7RHytmT_KIIhGe7ZxOgkRFIjgLA&oe=6946714C" alt="Dmuchańce dla dzieci">
+                    <div class="gallery-overlay">
+                        <span>Dmuchańce</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://scontent-waw2-1.xx.fbcdn.net/v/t39.30808-6/502575599_122223758792041355_1371579029971766186_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=DGafOL-8-tkQ7kNvwE2QiIG&_nc_oc=Adm7FAQKrhhav20pUx3QIYKVTSY8w25Qaq6L5CBcMM2NMc_XR9ROSi61jNwDPLOpDvA&_nc_zt=23&_nc_ht=scontent-waw2-1.xx&_nc_gid=ZINvxmMEKyqcopvqAPZs-g&oh=00_AfmQxMOMb_YiqqrDE1_QUWEybyQ5vZdPGtunZmJBqzB9Fg&oe=6946747A" alt="Fotobudka na imprezie">
+                    <div class="gallery-overlay">
+                        <span>Fotobudka</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://scontent-waw2-2.xx.fbcdn.net/v/t39.30808-6/480909636_122206296140041355_1449689269844643504_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WwFbJdPAmwkQ7kNvwE-StvN&_nc_oc=AdnhVcY99tnc7gnNEA8tPhr13oLG2ypcopyZrKhoqSK2o1JSHv-51juH09VUHmpF5Z4&_nc_zt=23&_nc_ht=scontent-waw2-2.xx&_nc_gid=P1-0_ZIFCxGzqiVWIQaOMw&oh=00_AflEw8pMuJbspjxnMmEuobbp23JM4wW8RoplFKuqf_fvzg&oe=69467544" alt="Namiot eventowy">
+                    <div class="gallery-overlay">
+                        <span>Namioty</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://scontent-waw2-1.xx.fbcdn.net/v/t39.30808-6/530242085_122229415376041355_8286457859540792667_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_ohc=j2WxPIRx4cYQ7kNvwEXGe_O&_nc_oc=Adm79xvSlQ5QXC4B6P_hE34nVTlz_V1ifG-pelphrFohlLFJiFj2Qo5XvFw-H36a5Ig&_nc_zt=23&_nc_ht=scontent-waw2-1.xx&_nc_gid=CZYI9aOdyg1osmnAzjtHhA&oh=00_AflnRO6fWEkI-b3MNVNC40QceKXz2JUku36_7p3WPgvsKg&oe=69464778" alt="Maskotki na evencie">
+                    <div class="gallery-overlay">
+                        <span>Maskotki</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://scontent-waw2-2.xx.fbcdn.net/v/t39.30808-6/492575624_122223110882041355_1817405228366695980_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=56UT3-lfDHsQ7kNvwHWrvCi&_nc_oc=AdlfwAQR5072ud0FynyQ8W3A2kqNfu76AyO188hOz6YoBKba1TenIQnnjLihU8KIdV0&_nc_zt=23&_nc_ht=scontent-waw2-2.xx&_nc_gid=ExnTKiG-87U2W21wMc_NfQ&oh=00_AfnYQwuhIL_-ag6Ya52Hq5-gX37vo2XRUcsDccnvrCtwnQ&oe=69467CD3" alt="Ścianka okolicznościowa">
+                    <div class="gallery-overlay">
+                        <span>Ścianki</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800&q=80" alt="Piknik rodzinny">
+                    <div class="gallery-overlay">
+                        <span>Piknik</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontakt" class="section kontakt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skontaktuj się z nami</h2>
+                <p class="section-description">Jesteśmy gotowi, aby pomóc Ci zorganizować niezapomnianą imprezę!</p>
+            </div>
+            
+            <div class="kontakt-grid">
+                <div class="kontakt-info">
+                    <div class="kontakt-item">
+                        <div class="kontakt-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div class="kontakt-details">
+                            <h3>Telefon</h3>
+                            <a href="tel:604735459" class="kontakt-link">604 735 459</a>
+                        </div>
+                    </div>
+                    
+                    <div class="kontakt-item">
+                        <div class="kontakt-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div class="kontakt-details">
+                            <h3>Godziny pracy</h3>
+                            <p>Pon - Pt: 9:00 - 18:00</p>
+                            <p>Sob: 10:00 - 14:00</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Added location as a separate kontakt-item like phone and hours -->
+                    <div class="kontakt-item">
+                        <div class="kontakt-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="kontakt-details">
+                            <h3>Lokalizacja</h3>
+                            <p>Bolszewo, Pomorskie</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form id="contactForm" class="kontakt-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Imię i nazwisko" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="tel" name="phone" placeholder="Numer telefonu" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email">
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Wiadomość" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full">Wyślij wiadomość</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-highlight">EVENT HORIZON</span>
+                </div>
+                <p class="footer-text">Solidna dawka radości na każdą okazję!</p>
+                <p class="footer-copyright">&copy; 2025 Event Horizon. Wszystkie prawa zastrzeżone. <br> Made by ErikCoding</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
